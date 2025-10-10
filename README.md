@@ -18,6 +18,8 @@ O objetivo principal era aplicar o padrão **Composite** para permitir que parte
 Somando agora o peso de NOME_DA_PARTE: PESO_DA_PARTE. Total parcial: SOMA_PARCIAL
 </pre>
 
+---
+
 ## 🗂️ Estrutura de Pastas (Java)
 
 <pre style="white-space: pre-wrap; word-wrap: break-word; background-color:#f6f8fa; padding:12px; border-radius:6px;">
@@ -38,45 +40,13 @@ CarComposite/
 └── README.md                           ← documentação + prompts da IA
 </pre>
 
+---
+
 ## 🧭 Diagrama UML Simplificado
 
-<pre style="white-space: pre-wrap; word-wrap: break-word; background-color:#f6f8fa; padding:12px; border-radius:6px;">
-                 ┌───────────────────────────────┐
-                 │        CarComponent           │  ◄── Classe Abstrata
-                 │───────────────────────────────│
-                 │ +getName(): String            │
-                 │ +getWeight(): double          │
-                 │ +add(CarComponent): void      │
-                 │ +remove(CarComponent): void   │
-                 │ +calculateWeight(double): double │
-                 └───────────────▲───────────────┘
-                                 │
-        ┌────────────────────────┴────────────────────────┐
-        │                                                 │
-┌───────────────────────────┐                ┌───────────────────────────┐
-│         CarPart           │                │        CarComposite       │
-│───────────────────────────│                │───────────────────────────│
-│ -name : String            │                │ -name : String            │
-│ -weight : double          │                │ -children : List<CarComponent> │
-│───────────────────────────│                │───────────────────────────│
-│ +calculateWeight(total): double │           │ +add(), +remove()        │
-│                               │             │ +calculateWeight(total): double │
-└───────────────────────────┘                └───────────────────────────┘
-                                                      ▲
-                                                      │
-                                           ┌──────────────────┐
-                                           │   CarBuilder     │
-                                           │──────────────────│
-                                           │ +buildCar()      │
-                                           └──────────────────┘
-                                                      ▲
-                                                      │
-                                           ┌──────────────────┐
-                                           │      Main        │
-                                           │──────────────────│
-                                           │ +main(String[])  │
-                                           └──────────────────┘
-</pre>
+![Diagrama UML do CarComposite](./assets/diagrama.png)
+
+---
 
 ## 📜 Histórico de Commits
 
@@ -126,6 +96,8 @@ Somando agora o peso de Suspensão: 60.00. Total parcial: 463.00
 Peso total do carro: 463.00 kg                        
 </pre>
 
+---
+
 ## 👩‍💻 Comandos para rodar o projeto (VSCODE)
 
 - Para gerar o bin estando na raiz do projeto
@@ -137,6 +109,8 @@ javac -encoding UTF-8 -d bin src/car/components/*.java src/car/structure/*.java 
 <pre style="white-space: pre-wrap; word-wrap: break-word; background-color:#f6f8fa; padding:12px; border-radius:6px;">
 java -cp bin car.Main 
 </pre>
+
+---
 
 ## 👩‍💻 Dupla Desenvolvedora
 
