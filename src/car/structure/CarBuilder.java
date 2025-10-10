@@ -5,7 +5,7 @@ import car.components.*;
 public class CarBuilder {
 
     public CarComponent buildCar() {
-        
+
         // Partes simples da carroceria
         CarPart paraLamas = new CarPart("Para-lamas", 15);
         CarPart portas = new CarPart("Portas", 40);
