@@ -44,7 +44,7 @@ CarComposite/
 
 ## 🧭 Diagrama UML Simplificado
 
-![Diagrama UML](.\assets\diagrama.jpg)
+![Diagrama UML](./assets/diagrama.jpg)
 
 ---
 
